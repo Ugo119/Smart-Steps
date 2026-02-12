@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">This information helps calculate your activity more accurately.</string>
+    <string name="gender">Gender</string>
+    <string name="height">Height</string>
+    <string name="weight">Weight</string>
+    <string name="female">Female</string>
+    <string name="male">Male</string>
+    <string name="my_profile">My profile</string>
+    <string name="skip">Skip</string>
+    <string name="start">Start</string>
+    <string name="used_to_calculate_distance">Used to calculate distance</string>
+    <string name="ok">Ok</string>
+    <string name="cancel">Cancel</string>
+    <string name="used_to_calculate_calories">Used to calculate calories</string>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Smart Steps</string>
+    <string name="vibe_player_name">VibePlayer</string>
+    <string name="permission_screen_subtitle">VibePlayer needs access to your music files to build your library and play songs</string>
+    <string name="allow_access_cta_text">Allow Access</string>
+</resources>
